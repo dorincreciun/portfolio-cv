@@ -38,7 +38,7 @@ export default function Cv() {
   const [scale, setScale] = useState(1);
 
   const fit = useCallback(() => {
-    const s = Math.min((window.innerHeight - 90) / H, (window.innerWidth - 24) / W, 1.4);
+    const s = Math.min((window.innerHeight - 130) / H, (window.innerWidth - 24) / W, 1.4);
     setScale(Math.max(s, 0.2));
   }, []);
 
@@ -121,7 +121,7 @@ export default function Cv() {
               <h2>PROJECTS</h2>
               <div className="job">
                 <div className="row"><span className="title">AuthFlow</span><span className="date">Full-stack authentication</span></div>
-                <div className="links"><a href="https://cv.creciun.dev">Demo</a> · <a href="https://github.com/dorincreciun">Backend</a> · <a href="https://github.com/dorincreciun">Frontend</a></div>
+                <div className="links"><a href="https://cv.creciun.dev" target="_blank" rel="noopener noreferrer">Demo</a> · <a href="https://github.com/dorincreciun" target="_blank" rel="noopener noreferrer">Backend</a> · <a href="https://github.com/dorincreciun" target="_blank" rel="noopener noreferrer">Frontend</a></div>
                 <ul>
                   <li>NestJS API with Redis sessions, Argon2 password hashing, CSRF protection, email verification and Swagger documentation</li>
                   <li>Next.js frontend with Feature-Sliced Design, a typed API client, route access control and active session management</li>
@@ -129,7 +129,7 @@ export default function Cv() {
               </div>
               <div className="job">
                 <div className="row"><span className="title">PizzaFlow</span><span className="date">Pizza delivery application</span></div>
-                <div className="links"><a href="https://github.com/dorincreciun">Demo</a> · <a href="https://github.com/dorincreciun">Code</a></div>
+                <div className="links"><a href="https://github.com/dorincreciun" target="_blank" rel="noopener noreferrer">Demo</a> · <a href="https://github.com/dorincreciun" target="_blank" rel="noopener noreferrer">Code</a></div>
                 <ul>
                   <li>Full-stack application built with Next.js and PostgreSQL, deployed on Vercel with Neon</li>
                 </ul>
@@ -167,10 +167,14 @@ export default function Cv() {
 
           <motion.div className="footer" initial={{ scaleX: 0 }} animate={{ scaleX: 1 }} style={{ transformOrigin: "left" }} transition={{ delay: 2.8, duration: 0.7 }} />
           <motion.div className="contact" style={{ left: 62 }} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 3, duration: 0.5 }}>
-            +373 60 255 043<br />creciundorin25@gmail.com
+            <a href="tel:+37360255043">+373 60 255 043</a><br />
+            <a href="mailto:creciundorin25@gmail.com">creciundorin25@gmail.com</a><br />
+            <span>Chișinău, Moldova</span>
           </motion.div>
           <motion.div className="contact" style={{ left: 335 }} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 3.1, duration: 0.5 }}>
-            cv.creciun.dev · Chișinău, Moldova<br />github.com/dorincreciun
+            <a href="https://cv.creciun.dev" target="_blank" rel="noopener noreferrer">cv.creciun.dev</a><br />
+            <a href="https://github.com/dorincreciun" target="_blank" rel="noopener noreferrer">github.com/dorincreciun</a><br />
+            <a href="https://www.linkedin.com/in/creciun-dev/" target="_blank" rel="noopener noreferrer">linkedin.com/in/creciun-dev</a>
           </motion.div>
           <motion.a
             className="cta"
