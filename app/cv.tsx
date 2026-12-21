@@ -121,7 +121,7 @@ export default function Cv() {
               <h2>PROJECTS</h2>
               <div className="job">
                 <div className="row"><span className="title">AuthFlow</span><span className="date">Full-stack authentication</span></div>
-                <div className="links"><a href="https://creciun.dev">Demo</a> · <a href="https://github.com/dorincreciun">Backend</a> · <a href="https://github.com/dorincreciun">Frontend</a></div>
+                <div className="links"><a href="https://cv.creciun.dev">Demo</a> · <a href="https://github.com/dorincreciun">Backend</a> · <a href="https://github.com/dorincreciun">Frontend</a></div>
                 <ul>
                   <li>NestJS API with Redis sessions, Argon2 password hashing, CSRF protection, email verification and Swagger documentation</li>
                   <li>Next.js frontend with Feature-Sliced Design, a typed API client, route access control and active session management</li>
